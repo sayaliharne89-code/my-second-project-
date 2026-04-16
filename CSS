@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #74ebd5, #ACB6E5);
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+.current-weather {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.forecast {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.days {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.day {
+    background: #f2f2f2;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+}
